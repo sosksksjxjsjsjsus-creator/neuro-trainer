@@ -157,7 +157,7 @@ a{color:#aab6ff}
     <div class="btns">
       <button class="btn" id="run" type="button">▶ Запустить тренажёр (Windows)</button>
       <a class="btn ghost" href="__PDF__" target="_blank" rel="noopener">Открыть PDF</a>
-      <a class="btn ghost" href="__LNK__" download>Скачать ярлык</a>
+      <a class="btn ghost" href="__LNK__" download="NeuroTrainer-presentation.lnk">Скачать ярлык</a>
     </div>
     <div class="hint" id="hint">Для Windows: нажмите «Запустить» → Win+R → Ctrl+V → Enter. Окно тренажёра и презентация откроются через 5–15 секунд.</div>
     <div class="runbox" id="runbox" hidden>
